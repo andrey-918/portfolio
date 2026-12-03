@@ -23,7 +23,7 @@ const projects: Project[] = [
     technologies: ['Go', 'Redis', 'Docker'],
     video: '/projects/cinema-queue-demo.mp4',
     poster: '/projects/cinema-queue-preview.jpg',
-    website: 'https://andrey-karganov.ru/cinema-queue.ru',
+    website: 'https://andrey-karganov.ru/cinema-queue',
     github: 'https://github.com/andrey-918/cinema-queue',
   },
   {
