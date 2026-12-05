@@ -58,7 +58,7 @@ const projects: Project[] = [
     poster: '/rice.png',
     video: '/projects/rice-demo.mp4',
     website: 'https://andrey-karganov.ru/rice',
-    github: 'https://github.com/andrey-918/rice',
+    github: 'https://github.com/andrey-918/Rice-Company-Website',
   },
   {
     id: 'cement',
