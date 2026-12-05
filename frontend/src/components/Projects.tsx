@@ -35,7 +35,7 @@ const projects: Project[] = [
     technologies: ['Go', 'PostgreSQL', 'React'],
     video: '/projects/cafe-between-demo.mp4',
     poster: '/cafe.jpg',
-    website: 'https://art-cafe.site',
+    website: 'https://andrey-karganov.ru/cafe',
     github: 'https://github.com/andrey-918/cafe-between',
   },
   {
@@ -47,6 +47,17 @@ const projects: Project[] = [
     technologies: ['Дизайн', 'Frontend'],
     video: '/projects/zharka-demo.mp4',
     poster: '/projects/zharka-preview.jpg',
+  },
+  {
+    id: 'rice',
+    title: 'Поставки риса',
+    category: 'Корпоративный сайт · Оптовые поставки',
+    summary: 'Рис оптом — понятно и надёжно',
+    details: 'Корпоративный сайт компании по поставкам риса: ассортимент, условия сотрудничества и преимущества собраны в одном месте.',
+    technologies: ['TypeScript', 'HTML', 'CSS', 'React'],
+    poster: '/rice.png',
+    website: 'https://andrey-karganov.ru/rice',
+    github: 'https://github.com/andrey-918/rice',
   },
   {
     id: 'cement',
