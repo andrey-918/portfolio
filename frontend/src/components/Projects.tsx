@@ -56,6 +56,7 @@ const projects: Project[] = [
     details: 'Корпоративный сайт компании по поставкам риса: ассортимент, условия сотрудничества и преимущества собраны в одном месте.',
     technologies: ['TypeScript', 'HTML', 'CSS', 'React'],
     poster: '/rice.png',
+    video: '/projects/rice-demo.mp4',
     website: 'https://andrey-karganov.ru/rice',
     github: 'https://github.com/andrey-918/rice',
   },
